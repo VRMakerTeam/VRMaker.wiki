@@ -1,0 +1,1 @@
+Now that you have the prerequisites covered, we can start configuring VR Maker.
