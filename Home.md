@@ -3,3 +3,9 @@ VR Maker is an open source tool for crafting virtual reality experiences. This r
 1. Prerequisites
 2. Configuration
 3. Build
+   * Compile Assets
+   * Compile VPlayer
+   * Compile VR Maker
+4. Run
+   * Run VR Maker
+   * Run Mobile Preview
