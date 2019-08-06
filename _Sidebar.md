@@ -6,4 +6,3 @@
 - [Compiling VR Maker](https://github.com/VRMakerTeam/VRMaker/wiki/Compiling-VR-Maker)
 4. **Run**
   * [Running VR Maker](https://github.com/VRMakerTeam/VRMaker/wiki/Running-VR-Maker)
-  * [Running the Mobile Preview](https://github.com/VRMakerTeam/VRMaker/wiki/Running-VR-Maker-Mobile-Preview)
