@@ -20,7 +20,8 @@ VR Maker is an open source tool for crafting virtual reality experiences. This r
    * Execute build.bat to compile all files.
 
 5. **Running VR Maker**
-   * Run run.bat to run VRMaker.
+   * Run run.bat to run VRMaker. [(How to create your first project)](https://github.com/VRMakerTeam/VRMaker/wiki/How-to-create-scene)
 
 6. **Running VPlayer on mobile**
    * 使用adb安装runpath\player\reviewer_cardboard.apk
+
