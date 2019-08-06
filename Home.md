@@ -17,7 +17,7 @@ VR Maker is an open source tool for crafting virtual reality experiences. This r
    * Use the Release Tool in the Menu Bar to Compile Platform Players.
 
 4. **Compiling VR Maker**
-   * Execute build.bat to compile all files.
+   * Execute build.bat to compile all files.[(Integrate Qt5.9 and VS2015)](https://github.com/VRMakerTeam/VRMaker/wiki/Compiling-VR-Maker)
 
 5. **Running VR Maker**
    * Run run.bat to run VRMaker. [(How to create your first project)](https://github.com/VRMakerTeam/VRMaker/wiki/How-to-create-scene)
